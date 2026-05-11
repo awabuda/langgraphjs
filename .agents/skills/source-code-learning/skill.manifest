@@ -1,0 +1,7 @@
+skill-manifest-version: 1
+skill-id: 30499bb03767ed107e570364f2bc062d14e81753eb31de7fee8359803b374afd
+
+files:
+  770be5dd5f0bf41f0652fb7505de3cd19522adf6dc50b42b36877074c5a4ed38  SKILL.md
+  0c6fab0c462dc580f39acdf42a5a6d73a497498d80d097c6a160539b7e636aa1  agents/openai.yaml
+  6c56547b2e6e5d5b0e48ca0f388158ced8072a2e2685581478e6507b61ae0852  references/output_template.md

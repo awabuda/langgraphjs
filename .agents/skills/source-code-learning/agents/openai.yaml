@@ -1,0 +1,7 @@
+interface:
+  display_name: "Source Code Learning"
+  short_description: "聚焦用户问题与真实代码链，用白话拆解陌生仓库主链路和阅读顺序"
+  default_prompt: "Use $source-code-learning to answer this source-code question in simple Chinese. Focus on the user's scope first, trace at least one concrete file-and-symbol path through the code, keep hypotheses internal unless needed, recommend a beginner reading order, and internally judge the result against the quality bar before stopping. After you can state the conclusion, run at least two more narrow research passes to enrich or pressure-test the answer unless the user explicitly asks for brevity, and integrate those findings into the main body instead of adding standalone exploration sections by default. Do not show the internal review or Rubric Snapshot by default; only show it when the user explicitly asks for evaluation or acceptance judgment. If the answer is not strong enough, gather more evidence and improve it."
+
+policy:
+  allow_implicit_invocation: false

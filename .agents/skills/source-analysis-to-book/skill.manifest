@@ -1,0 +1,15 @@
+skill-manifest-version: 1
+skill-id: 53e2cdce11468fcdabeade2c17d33326213ad7d19a7eadf001fb3cc635ba4dc2
+
+files:
+  a30b85ec53ab11d235368e85d8f05bc99f54e92884b6582b36960b428006602f  SKILL.md
+  ef6e272ab6a9ecd1e759893545e4f9ca58d1a1df3697ff9cb2b46fbc3b445827  references/collaboration.md
+  f434f0b909c7b4d88337397776614a48b6b5678cf412fd162ff9bea9ce2374fb  references/commit-conventions.md
+  83ed980914af195286ace7cc25bb8b39e472a0d8b620d41538a440ad567d1c17  references/quality-gates.md
+  b7cb97e6a4bc8cbdbeb1d1a2e08667207c0fd8c0e85c19972ef48846821eaa0e  references/task-recipes.md
+  c6faca743e01dfc88cf1497c21ab61d558ebf237b015c782f63e6601deb47ab3  references/workflow.md
+  8766138bf7224f8d1f60ebd1be6fd228097b9a28cb460ed7f4741a9d8200b614  references/workspace-structure.md
+  ebc70460642a521e3de5e6e115af121d43c46387812f6b7a3ce9f454c92047db  references/writing-rules.md
+  b245daf2a9f267363771528f21e90737b0e77e3cf7468309fcaccc48898db95e  templates/app.js
+  edc348f434a19a68b4162b0eff32fd672174248dd8c57c705b3b081370be826e  templates/index.html
+  b78ed5193bd16a39c49747882647405a0c70df96c1f76c24117603d04a1278c9  templates/style.css

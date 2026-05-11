@@ -1,0 +1,9 @@
+skill-manifest-version: 1
+skill-id: 443b12b0a6453605b23613e03f1bb7b9fbe2fcfd34123c6ce5c2d8b86df93337
+
+files:
+  5c06968e919b58f798a917d96ad12c759c3f554886075885d46ada1c01103a48  SKILL.md
+  45b7b72811e470d3a3018c60918b830056d031df4577c2f06dfc6b21969c0d11  references/confidence-scoring.md
+  43cc90b2f4995b8432809400390e6257647b4a336cad1359c0d7db1ef46ebb26  references/cross-validation.md
+  03e2a74c98221cbb6d0bfac8b4298e892edad87e040ebaba17a2a55e82afcde9  references/data-sources.md
+  ee86603f04bc3b8090f802a08d7b08b31bdc08f5ba3273144cfa1db76df0a073  references/output-templates.md
